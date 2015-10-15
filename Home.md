@@ -21,7 +21,7 @@ external programs make use of it. E.g. have a look at
 URLs from a CSS file.
 
 Wget2 will stay as an own executable separate from Wget.<br>
-So you can install and test Wget2 without endangering their existing architecture and
+So you can install and test Wget2 without endangering your existing architecture and
 scripts.
 
 ## What is missing
