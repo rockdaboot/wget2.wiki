@@ -5,8 +5,9 @@ discuss, etc.<br>
 The codebase is hosted in the 'wget2' branch of wget's git repository and on
 github - both will be regularly synced.
 
-[Wget repo](https://savannah.gnu.org/git/?group=wget) (checkout 'wget2' after cloning)
-[Github repo](https://github.com/rockdaboot/wget2)
+  [Wget2 on Savannah](https://savannah.gnu.org/git/?group=wget) (checkout branch 'wget2' afte cloning)
+
+  [Wget2 on Github](https://github.com/rockdaboot/wget2)
 
 The idea is to have a fresh and maintainable codebase with features like
 multithreaded downloads, HTTP2, OCSP, HSTS, Metalink, IDNA2008, Public Suffix
