@@ -79,7 +79,7 @@ Option|Wget|Wget2|Comment
 --default_page||✓|
 --dns-caching||✓|
 --exclude-directories|✓||
---egd-file||✓|
+--egd-file|✓|✓|A Noop for compatibility (GnuTLS can be compiled/configured to use EGD)
 --follow-ftp|✓||
 --force-atom||✓|
 --force-css||✓|
