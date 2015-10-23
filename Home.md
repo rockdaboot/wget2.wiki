@@ -94,7 +94,6 @@ Option|Wget|Wget2|Comment
 --force-rss||✓|
 --force-sitemap||✓|
 --gnutls-options||✓|
---hsts|✓||
 --http2||✓|
 --http-proxy||✓|
 --https-proxy||✓|
