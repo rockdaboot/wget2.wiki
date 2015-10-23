@@ -97,7 +97,7 @@ Option|Wget|Wget2|Comment
 --http2||✓|
 --http-proxy||✓|
 --https-proxy||✓|
---if-modified-since|✓||
+--if-modified-since|✓||Wget2 uses If-Modified-Since when timestamping is turned on
 --ignore-length|✓||
 --include-directories|✓||
 --input-encoding||✓|
