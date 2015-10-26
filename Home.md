@@ -49,6 +49,7 @@ scripts.
     --cookie-suffixes   Load public suffixes from file. They prevent 'supercookie' vulnerabilities.
     --chunk-size        Download large files in multithreaded chunks. (default: 0 (=off))
                         Example: wget --chunk-size=1M
+    --check-hostname    Check the server's certificate's hostname. (default: on)
 
 - new 'include' statement for config files, e.g. to load /etc/wget/conf.d/*.conf
 - --input-file - (reading URLs from stdin) starts downloading with the first
