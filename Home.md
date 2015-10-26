@@ -57,7 +57,8 @@ scripts.
 - check HTTP 'ETag' to avoid parsing doublettes
 - use HTTP 'Accept-Encoding': gzip, deflate, lzma, bzip2
 - CLI string options can be set to NULL by prepending a --no-, e.g. --no-user-agent
-- boolean CLI options all be set to true or false
+- boolean CLI options can all be set to true or false
+- $WGETRC is not read so far
 
 ## Differing CLI options Wget/Wget2
 
