@@ -39,7 +39,7 @@ scripts.
     --force-sitemap     Treat input file as Sitemap. (default: off)
     --force-atom        Treat input file as Atom Feed. (default: off)
     --force-rss         Treat input file as RSS Feed. (default: off)
-    --num-threads       Max. concurrent download threads. (default: 5)
+    --max-threads       Max. concurrent download threads. (default: 5)
     --gnutls-options    Custom GnuTLS priority string. Interferes with --secure-protocol. (default: none)
     --ocsp-stapling     Use OCSP stapling to verify the server's certificate. (default: on)
     --ocsp              Use OCSP server access to verify server's certificate. (default: on)
