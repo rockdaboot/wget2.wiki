@@ -74,9 +74,7 @@ Option|Wget|Wget2|Comment
 --chunk-size||✓|
 --config|✓||
 --content-on-error|✓||
---continue|✓||
 --convert-file-only|✓||
---continue-download||✓|
 --cookie-suffixes||✓|
 --dns-caching||✓|
 --exclude-directories|✓||
