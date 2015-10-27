@@ -50,6 +50,15 @@ scripts.
     --chunk-size        Download large files in multithreaded chunks. (default: 0 (=off))
                         Example: wget --chunk-size=1M
     --check-hostname    Check the server's certificate's hostname. (default: on)
+    --dns-caching       Caching of domain name lookups. (default: on)
+    --http-proxy        Set HTTP proxy/proxies, overriding environment variables.
+    --https-proxy       Set HTTPS proxy/proxies, overriding environment variables.
+    --input-encoding    Character encoding of the file contents read with --input-file. (default: local encoding)
+    --tcp-fastopen      Enable TCP Fast Open (TFO). (default: on)
+    --robots            Respect robots.txt standard for recursive downloads. (default: on)
+    --random-file       File to be used as source of random data.
+
+
 
 - new 'include' statement for config files, e.g. to load /etc/wget/conf.d/*.conf
 - --input-file - (reading URLs from stdin) starts downloading with the first
@@ -102,7 +111,7 @@ Option|Wget|Wget2|Comment
 --input-encoding||✓|
 --limit-rate|✓||
 --method|✓||
---num-threads||✓|
+--max-threads||✓|
 --ocsp||✓|
 --ocsp-file||✓|
 --ocsp-stapling||✓|
