@@ -112,6 +112,7 @@ Option|Wget|Wget2|Comment
 --limit-rate|✓||
 --method|✓||
 --max-threads||✓|
+--netrc|✓||
 --ocsp||✓|
 --ocsp-file||✓|
 --ocsp-stapling||✓|
