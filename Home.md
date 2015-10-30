@@ -59,7 +59,7 @@ scripts.
     --random-file       File to be used as source of random data.
 
 
-
+## Different behavior of Wget2
 - new 'include' statement for config files, e.g. to load /etc/wget/conf.d/*.conf
 - --input-file - (reading URLs from stdin) starts downloading with the first
   URL to allow slow URL generators feed Wget2
@@ -128,7 +128,7 @@ Option|Wget|Wget2|Comment
 --report-speed|✓||
 --retr-symlinks|✓||
 --retry-connrefused|✓||
---robots||✓|
+--robots||✓|Wget1.x has a robots command but no option, -e robots=1 does the job
 --show-progress|✓||
 --start-pos|✓||
 --tcp-fastopen||✓|
