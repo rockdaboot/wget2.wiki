@@ -113,6 +113,7 @@ Option|Wget|Wget2|Comment
 --method|✓||
 --max-threads||✓|
 --netrc|✓||
+--netrc-file||✓|Mainly for test code usage to test .netrc files
 --ocsp||✓|
 --ocsp-file||✓|
 --ocsp-stapling||✓|
