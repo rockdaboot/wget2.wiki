@@ -81,7 +81,8 @@ Option|Wget|Wget2|Comment
 --body-file|✓||
 --check-hostname||✓|
 --chunk-size||✓|
---config|✓||
+--config|✓|✓|Same as --config-file, for compatibilty with Wget1.x
+--config-file||✓|
 --content-on-error|✓||
 --convert-file-only|✓||
 --cookie-suffixes||✓|
