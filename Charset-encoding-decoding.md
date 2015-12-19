@@ -11,7 +11,6 @@ We basically need 4 different settings for character encoding.
 These 4 encodings may all be needed for one single invocation of Wget. Any combination should be allowed. This is why we need 4 different command line options.
 
 [How to encode HTTP Get strings](http://stackoverflow.com/questions/1549213/whats-the-correct-encoding-of-http-get-request-strings)
-This document says, 
 
 ### Escaping/Unescaping
 URLs may be partially %-encoded (escaped). We should only support single-escaped strings.
@@ -23,3 +22,8 @@ URLs should first be parsed into their parts, the host part unescaped and conver
 ### Generating the filename
 If host is part of the filename/path: convert host to filename encoding, if not possible use punycode.
 Convert the remaining part of the filename into filename encoding if possible. Percent-encode all special characters (not printable or not allowed for the file system).
+
+### Document encoding
+ * about encoding see http://nikitathespider.com/articles/EncodingDivination.html
+ * about GET encoding see http://stackoverflow.com/questions/1549213/whats-the-correct-encoding-of-http-get-request-strings
+ * [RFC 3986 URI generic syntax](http://www.rfc-base.org/rfc-3986.html)
