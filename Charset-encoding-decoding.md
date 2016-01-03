@@ -29,3 +29,4 @@ Convert the remaining part of the filename into filename encoding if possible. P
  * [RFC 3986 URI generic syntax](http://www.rfc-base.org/rfc-3986.html)
  * [W3Schools URL Encoding] http://www.w3schools.com/tags/ref_urlencode.asp
  * [W3Schools Charset] http://www.w3schools.com/tags/ref_charactersets.asp
+ * [W3Schools HTML Entities] http://www.w3schools.com/html/html_entities.asp
