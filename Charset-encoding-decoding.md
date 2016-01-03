@@ -27,3 +27,5 @@ Convert the remaining part of the filename into filename encoding if possible. P
  * about encoding see http://nikitathespider.com/articles/EncodingDivination.html
  * about GET encoding see http://stackoverflow.com/questions/1549213/whats-the-correct-encoding-of-http-get-request-strings
  * [RFC 3986 URI generic syntax](http://www.rfc-base.org/rfc-3986.html)
+ * [W3Schools URL Encoding] http://www.w3schools.com/tags/ref_urlencode.asp
+ * [W3Schools Charset] http://www.w3schools.com/tags/ref_charactersets.asp
