@@ -47,3 +47,18 @@ Sync your 'new-feature' branch before generating patches:
 - git format-patch -1 (generate patch from last commit to send it via email to bug-wget@gnu.org)
 - git push -f (pushing updated tree to your github new-feature branch)
 Assume 'new-feature' is a private branch where you can do all the dirty things that you shouldn't on public/shared branches. As soon as your patch has been accepted, remove the branch 'new-feature' locally and from Github.
+
+### For Maintainers Only: Keeping multiple repositories in Sync
+For both Wget and Wget2 we have the official repository on the GNU Savannah servers and an unofficial fork on GitHub that is used for firing the Travis tests and other integrations. Hence, it is important that both these repositories remain in sync. For that, please create a new Git remote with multiple push URLs, so that when pushing code, it is automatically pushed to multiple repositories simultaneously.
+
+```
+$ git remote add all darnir@git.sv.gnu.org:/srv/git/wget/wget2.git
+$ git remote set-url --add --push all git@github.com:darnir/wget2.git
+$ git remote set-url --add --push all darnir@git.sv.gnu.org:/srv/git/wget/wget2.git
+$ git remote set-url --add --push all git@github.com:rockdaboot/wget2.git
+```
+
+This will create a remote called "all" which will push to 3 repositories simultaneously:
+- The official savannah repository
+- Tim's Repository on GitHub which is used for Travis tests
+- Darshit's Repository on GitHub which is his private GitHub fork
