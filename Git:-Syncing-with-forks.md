@@ -1,5 +1,3 @@
-not ready yet:
-
 ### Maintainer: Cloning wget2 repository
 This is the official repository.
 - git clone git://git.savannah.gnu.org/wget/wget2.git
