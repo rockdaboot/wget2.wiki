@@ -39,6 +39,7 @@ scripts.
     --force-sitemap     Treat input file as Sitemap. (default: off)
     --force-atom        Treat input file as Atom Feed. (default: off)
     --force-rss         Treat input file as RSS Feed. (default: off)
+    --follow-metalink   Parse and follow metalink files and don't save them (default: on)
     --max-threads       Max. concurrent download threads. (default: 5)
     --gnutls-options    Custom GnuTLS priority string. Interferes with --secure-protocol. (default: none)
     --ocsp-stapling     Use OCSP stapling to verify the server's certificate. (default: on)
@@ -90,6 +91,7 @@ Option|Wget|Wget2|Comment
 --exclude-directories|✓||
 --egd-file|✓|✓|A Noop for compatibility (GnuTLS can be compiled/configured to use EGD)
 --follow-ftp|✓||
+--follow-metalink||✓|
 --force-atom||✓|
 --force-css||✓|
 --ftp-password|✓||
@@ -110,7 +112,9 @@ Option|Wget|Wget2|Comment
 --ignore-length|✓||
 --include-directories|✓||
 --input-encoding||✓|
+--input-metalink|✓||
 --limit-rate|✓||
+--metalink-over-http|✓||Wget2 does this automatically
 --method|✓||
 --max-threads||✓|
 --netrc|✓||
@@ -119,6 +123,7 @@ Option|Wget|Wget2|Comment
 --ocsp-file||✓|
 --ocsp-stapling||✓|
 --passive-ftp|✓||
+--preferred-location|✓||Wget2 respects priorities and order of locations
 --preserve-permissions|✓||
 --proxy-password|✓||
 --proxy-user|✓||
