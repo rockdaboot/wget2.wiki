@@ -39,6 +39,7 @@ scripts.
     --force-sitemap     Treat input file as Sitemap. (default: off)
     --force-atom        Treat input file as Atom Feed. (default: off)
     --force-rss         Treat input file as RSS Feed. (default: off)
+    --force-metalink    Treat input file as Metalink. (default: off)
     --metalink          Parse and follow metalink files and don't save them (default: on)
     --max-threads       Max. concurrent download threads. (default: 5)
     --gnutls-options    Custom GnuTLS priority string. Interferes with --secure-protocol. (default: none)
@@ -94,6 +95,9 @@ Option|Wget|Wget2|Comment
 --metalink||✓|
 --force-atom||✓|
 --force-css||✓|
+--force-metalink||✓|
+--force-rss||✓|
+--force-sitemap||✓|
 --ftp-password|✓||
 --ftps-clear-data-connection|✓||
 --ftps-fallback-to-ftp|✓||
@@ -102,8 +106,6 @@ Option|Wget|Wget2|Comment
 --ftp-user|✓||
 --glob|✓||
 --header|✓||
---force-rss||✓|
---force-sitemap||✓|
 --gnutls-options||✓|
 --http2||✓|
 --http-proxy||✓|
@@ -112,7 +114,7 @@ Option|Wget|Wget2|Comment
 --ignore-length|✓||
 --include-directories|✓||
 --input-encoding||✓|
---input-metalink|✓||
+--input-metalink|✓|(✓)|Wget2 uses a combination of --input-file and --force-metalink
 --limit-rate|✓||
 --metalink-over-http|✓||Wget2 does this automatically
 --method|✓||
