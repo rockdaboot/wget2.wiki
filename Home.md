@@ -115,7 +115,7 @@ Option|Wget|Wget2|Comment
 --include-directories|✓||
 --input-encoding||✓|
 --input-metalink|✓|(✓)|Wget2 uses a combination of --input-file and --force-metalink
---limit-rate|✓||
+--limit-rate|✓||For Wget2 use a bandwidth limiter like trickle
 --metalink-over-http|✓||Wget2 does this automatically
 --method|✓||
 --max-threads||✓|
