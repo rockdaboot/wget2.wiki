@@ -59,7 +59,7 @@ scripts.
     --tcp-fastopen      Enable TCP Fast Open (TFO). (default: on)
     --robots            Respect robots.txt standard for recursive downloads. (default: on)
     --random-file       File to be used as source of random data.
-
+    --fsync-policy      Use fsync() to wait for data being written to the pysical layer. (default: off)
 
 ## Different behavior of Wget2
 - new 'include' statement for config files, e.g. to load /etc/wget/conf.d/*.conf
