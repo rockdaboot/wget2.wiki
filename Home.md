@@ -85,7 +85,6 @@ Option|Wget|Wget2|Comment
 --chunk-size||✓|
 --config|✓|✓|Same as --config-file, for compatibilty with Wget1.x
 --config-file||✓|
---content-on-error|✓||
 --convert-file-only|✓||
 --cookie-suffixes||✓|
 --dns-caching||✓|
