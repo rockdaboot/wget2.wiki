@@ -7,7 +7,7 @@ _Just removed the points that are already done (Tim)_
 1. The progress bar does not account for any other output that Wget2 may produce. As a result, it always overwrites whatever log messages are output. Implementing this correctly will be hard. Unless a progress bar is allowed only in a quiet mode where there is no other text being printed to `stdout`.<br>
 _Logging and Errors could go above the current progress bars - not sure if this is possible with ANSI codes. Ncurses could solve the problem, but introduces another dependency + CPU load when starting and not using progress bar at all (Debian tends to non-lazy linking)_
 
-2. The %age calculation of the progress bar is broken too. The command line `$ wget2 --progress --threads=1 www.example.com www.google.com` produces the following output:
+2. The %age calculation of the progress bar is broken too. The command line `$ wget2 --progress=bar --max-threads=1 www.example.com www.google.com` produces the following output:
 ```
 378% [=====================================================================>]
      [Files: 3/3  Bytes: 155168                                             ]
