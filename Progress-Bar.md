@@ -4,13 +4,10 @@ We already know that the progress bar in Wget2 is broken (so far it is simply a 
 
 _Just removed the points that are already done (Tim)_
 
-1. *NO* file is downloaded when the command line used is `$ wget2 --progress www.example.com`. I'm still investigating this issue. <br>
-_Explanation: --progress expects an argument, which is www.example.com. So no URL is given. I changed the code to print out a message 'nothing to do'. But since there is nothing supported but 'bar', Wget2 should also print out an error in the above case._
-
-2. The progress bar does not account for any other output that Wget2 may produce. As a result, it always overwrites whatever log messages are output. Implementing this correctly will be hard. Unless a progress bar is allowed only in a quiet mode where there is no other text being printed to `stdout`.<br>
+1. The progress bar does not account for any other output that Wget2 may produce. As a result, it always overwrites whatever log messages are output. Implementing this correctly will be hard. Unless a progress bar is allowed only in a quiet mode where there is no other text being printed to `stdout`.<br>
 _Logging and Errors could go above the current progress bars - not sure if this is possible with ANSI codes. Ncurses could solve the problem, but introduces another dependency + CPU load when starting and not using progress bar at all (Debian tends to non-lazy linking)_
 
-3. The %age calculation of the progress bar is broken too. The command line `$ wget2 --progress --threads=1 www.example.com www.google.com` produces the following output:
+2. The %age calculation of the progress bar is broken too. The command line `$ wget2 --progress --threads=1 www.example.com www.google.com` produces the following output:
 ```
 378% [=====================================================================>]
      [Files: 3/3  Bytes: 155168                                             ]
