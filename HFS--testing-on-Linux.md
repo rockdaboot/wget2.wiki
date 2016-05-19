@@ -17,3 +17,5 @@ $ ./configure
 $ make 
 $ make check
 ```
+
+Just found a possible bug (unexpected behavior) in HFS+, see [Debian Bug #824743](http://bugs.debian.org/cgi-bin/bugreport.cgi?bug=824743), which breaks tests/test-wget-1.c.
