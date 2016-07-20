@@ -30,8 +30,7 @@ scripts.
 - FTP(S) support
 - WARC support
 - Several Wget options are missing.
-- HTTP/2 pipelining is missing
-- API documentation
+- API documentation incomplete
 
 ## New options
 
