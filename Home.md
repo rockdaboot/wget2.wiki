@@ -2,10 +2,12 @@
 
 The development of Wget2 started and everybody is invited to contribute, test,
 discuss, etc.<br>
-The codebase is hosted in the 'wget2' branch of wget's git repository and on
-github - both will be regularly synced.
+The codebase is hosted in the 'wget2' branch of wget's git repository, on
+Gitlab and on Github - all will be regularly synced.
 
   [Wget2 on Savannah](https://savannah.gnu.org/git/?group=wget) (checkout branch 'wget2' after cloning)
+
+  [Wget2 on Gitlab](https://gitlab.com/rockdaboot/wget2)
 
   [Wget2 on Github](https://github.com/rockdaboot/wget2)
 
@@ -59,6 +61,9 @@ scripts.
     --robots            Respect robots.txt standard for recursive downloads. (default: on)
     --random-file       File to be used as source of random data.
     --fsync-policy      Use fsync() to wait for data being written to the pysical layer. (default: off)
+    --tls-resume        Enable TLS Session Resumption. (default: on)
+    --tls-session-file  Set file for TLS Session caching. (default: ~/.wget-session)
+    --tls-false-start   Enable TLS False Start (needs GnuTLS 3.5+). (default: on)
 
 ## Different behavior of Wget2
 - new 'include' statement for config files, e.g. to load /etc/wget/conf.d/*.conf
