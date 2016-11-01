@@ -45,10 +45,15 @@ The wget2 configure script currently executes `cat` and `rm` both ~2000 times. T
 
 `bash` supports loadable builtins, on Debian you can install them via `apt-get install bash-builtins`, on other systems you might clone bash sources and compile examples/loadables/. But Debian doesn't include a compiled builtin `cat`, just the source code. Also, there is currently no `rm` module, but I already send a patch for `rm [-rf]` - this will be included in the next bash release.
 
-To enable/load those builtins, it needs the following lines in either the `./configure` script, or the `config.site` (not tested yet) or in `.bashrc`:
+To enable/load those builtins, it needs the following lines in either the `./configure` script, or into `config.site`:
 
-    enable -f <patch-to-rm-builtin> rm
-    enable -f <patch-to-cat-builtin> cat
+```
+# load rm and cat loadable modules to bash
+if [ -n "$BASH" ]; then
+  enable -f ~/src/bash/examples/loadables/rm rm
+  enable -f ~/src/bash/examples/loadables/cat cat
+fi
+```
 
 Now we have ~7% speed gain in comparison with not using builtins.
 
