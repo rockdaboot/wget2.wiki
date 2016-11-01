@@ -72,3 +72,7 @@ The above measurements where done with `CFLAGS=-O2 -g`, plus lot's of warning fl
     time dash ./configure -q
     real    0m21.876s
 
+
+# Check your editor / IDE regarding file change notifications
+
+When starting testing, I soon realized that my IDE (Netbeans 8.1) starts parsing the whole project when starting './configure'. Well yes, config.h changed and that IDE starts parsing even when backgrounded. I didn't find a know to switch it off yet (closed the project for this measurements here). I just mention that because it adds ~75% to slowness to a './configure' run. Other IDE and 'intelligent' editors might behave similar.
