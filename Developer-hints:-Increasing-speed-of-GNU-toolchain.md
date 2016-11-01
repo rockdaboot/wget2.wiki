@@ -82,6 +82,10 @@ When starting testing, I soon realized that my IDE (Netbeans 8.1) starts parsing
 
 This modules takes a huge amount of this projects `./configure` time. Because it tests each single warning flag (out of a pretty large list) which invokes the compiler each time.
 
+In comparison to our compiler flags hint, we see a ~20% boost.
+
     time bash ./configure -q --disable-gcc-warnings
     real    0m17.357s
 
+There is some potential in optimizing or replacing this module (I don't want to miss it's features).
+This it what I currently do... to be continued.
