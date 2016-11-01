@@ -1,0 +1,58 @@
+# Using `ccache`
+
+Installing `ccache` gave me an ~25% speed increase of the `./configure` run:
+
+    time bash ./configure -q
+    without `ccache`: real    0m33.464s
+    with `ccache`: real    0m25.197s
+
+These timings are 'hot' `./configure` runs.
+
+Make sure that `/usr/lib/ccache` is on your path:
+
+    export PATH="/usr/lib/ccache:$PATH"
+
+If you like colored diagnostics with gcc, add `-fdiagnostics-color=always` to your `CFLAGS`.
+
+
+# Using `dash`
+
+`Dash` is generally faster than `bash` and is able to run `./configure` scripts.
+
+Be warned that Debian's `dash` has been built without support for `$LINENO`, which makes `./configure` falling back to `bash`. So if you don't experience an increase of speed, check with `dash -c 'echo $LINENO'`. If you just get an empty line, you are struck. I opened [#842242](http://bugs.debian.org/cgi-bin/bugreport.cgi?bug=842242) for discussion.
+
+What I did was (but know what you are doing)
+
+```
+apt-get source dash
+cd dash-0.5.8/
+vi debian/rules (removing --disable-lineno)
+LC_ALL=C debuild -b -uc -us
+sudo dpkg -i ../dash_0.5.8-2.3_amd64.deb
+```
+
+If you forget the LC_ALL=C, you might experience errors regarding the `:` operator when running a configure script.
+
+Now we have ~9% speed gain in comparison with bash.
+
+    time dash ./configure -q
+    real    0m22.971s
+
+
+# If you are stuck with `bash`
+
+The wget2 configure script currently executes `cat` and `rm` both ~2000 times. That are ~4000 forks and execs which sum up to a nice amount of time. To avoid this overhead, you need those commands as 'builtins'.
+
+`bash` supports loadable builtins, on Debian you can install them via `apt-get install bash-builtins`, on other systems you might clone bash sources and compile examples/loadables/. But Debian doesn't include a compiled builtin `cat`, just the source code. Also, there is currently no `rm` module, but I already send a patch for `rm [-rf]` - this will be included in the next bash release.
+
+To enable/load those builtins, it needs the following lines in either the `./configure` script, or the `config.site` (not tested yet) or in `.bashrc`:
+
+    enable -f <patch-to-rm-builtin> rm
+    enable -f <patch-to-cat-builtin> cat
+
+Now we have ~7% speed gain in comparison with not using builtins.
+
+    time dash ./configure -q
+    real    0m23.417s
+
+There is more potential when replacing other often called external commands. I wrote a tool to find out which commands are forked how often and how much CPU time they need: [librusage](https://gitlab.com/rockdaboot/librusage)
