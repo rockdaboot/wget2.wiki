@@ -61,3 +61,14 @@ Now we have ~7% speed gain in comparison with not using builtins.
     real    0m23.417s
 
 There is more potential when replacing other often called external commands. I wrote a tool to find out which commands are forked how often and how much CPU time they need: [librusage](https://gitlab.com/rockdaboot/librusage)
+
+
+# Checking your compiler flags
+
+Since there are several hundred calls to the compiler per `./configure` run, the default `CFLAGS` variable should not use optimization. gcc defaults to -O0, but giving that explicitly won't harm.
+
+The above measurements where done with `CFLAGS=-O2 -g`, plus lot's of warning flags from the `manywarnings` gnulib module. Without -O2 this gives me another ~7% gain (not as much as I expected):
+
+    time dash ./configure -q
+    real    0m21.876s
+
