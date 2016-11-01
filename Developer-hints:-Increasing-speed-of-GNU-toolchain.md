@@ -57,7 +57,7 @@ fi
 
 Now we have ~7% speed gain in comparison with not using builtins.
 
-    time dash ./configure -q
+    time bash ./configure -q
     real    0m23.417s
 
 There is more potential when replacing other often called external commands. I wrote a tool to find out which commands are forked how often and how much CPU time they need: [librusage](https://gitlab.com/rockdaboot/librusage)
@@ -69,10 +69,19 @@ Since there are several hundred calls to the compiler per `./configure` run, the
 
 The above measurements where done with `CFLAGS=-O2 -g`, plus lot's of warning flags from the `manywarnings` gnulib module. Without -O2 this gives me another ~7% gain (not as much as I expected):
 
-    time dash ./configure -q
+    time bash ./configure -q
     real    0m21.876s
 
 
 # Check your editor / IDE regarding file change notifications
 
 When starting testing, I soon realized that my IDE (Netbeans 8.1) starts parsing the whole project when starting './configure'. Well yes, config.h changed and that IDE starts parsing even when backgrounded. I didn't find a know to switch it off yet (closed the project for this measurements here). I just mention that because it adds ~75% to slowness to a './configure' run. Other IDE and 'intelligent' editors might behave similar.
+
+
+# Speeding up 'manywarnings' gnulib module
+
+This modules takes a huge amount of this projects `./configure` time. Because it tests each single warning flag (out of a pretty large list) which invokes the compiler each time.
+
+    time bash ./configure -q --disable-gcc-warnings
+    real    0m17.357s
+
