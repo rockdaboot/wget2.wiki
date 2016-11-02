@@ -63,7 +63,7 @@ Now we have ~7% speed gain in comparison with not using builtins.
 There is more potential when replacing other often called external commands. I wrote a tool to find out which commands are forked how often and how much CPU time they need: [librusage](https://gitlab.com/rockdaboot/librusage)
 
 
-# Checking your compiler flags
+# Check your compiler flags
 
 Since there are several hundred calls to the compiler per `./configure` run, the default `CFLAGS` variable should not use optimization. gcc defaults to -O0, but giving that explicitly won't harm.
 
@@ -78,14 +78,19 @@ The above measurements where done with `CFLAGS=-O2 -g`, plus lot's of warning fl
 When starting testing, I soon realized that my IDE (Netbeans 8.1) starts parsing the whole project when starting './configure'. Well yes, config.h changed and that IDE starts parsing even when backgrounded. I didn't find a know to switch it off yet (closed the project for this measurements here). I just mention that because it adds ~75% to slowness to a './configure' run. Other IDE and 'intelligent' editors might behave similar.
 
 
-# Speeding up 'manywarnings' gnulib module
+# Speeding up `manywarnings` gnulib module
 
 This modules takes a huge amount of this projects `./configure` time. Because it tests each single warning flag (out of a pretty large list) which invokes the compiler each time.
 
 In comparison to our compiler flags hint, we see a ~20% boost.
 
     time bash ./configure -q --disable-gcc-warnings
-    real    0m17.357s
+    real    0m17.271s
 
-There is some potential in optimizing or replacing this module (I don't want to miss it's features).
-This it what I currently do... to be continued.
+So I replaced the `manywarnings` module with my own version which basically takes advantage of
+
+    gcc -Q --help=warnings,C
+
+Wget2's configure script also checks for `clang` and takes advantage of `-Weverything`.
+
+It takes only ~100ms extra time here when enabled (`touch .manywarnings` and `./configure` again).
