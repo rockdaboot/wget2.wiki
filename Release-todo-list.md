@@ -5,7 +5,7 @@
 - tag repo:
 ```
 git commit -a -m "Release Vx.y.z"
-git tag -s -m "Releasev Vx.y.z" wget2-x.y.z
+git tag -s -m "Release Vx.y.z" wget2-x.y.z
 git push --follow-tags
 ```
    - [ ] Upload triplet to ftp-upload.gnu.org/incoming/ftp or /incoming/alpha
