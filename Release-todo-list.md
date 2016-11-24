@@ -2,7 +2,7 @@
 - Increase/set version numbers (wget2 and libwget) in configure.ac
 - Update NEWS
 - make distcheck
-- tag repo
+- tag repo:
 ```
 git commit -a -m "Release Vx.y.z"
 git tag -s -m "Releasev Vx.y.z" wget2-x.y.z
