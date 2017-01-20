@@ -5,7 +5,7 @@ discuss, etc.<br>
 The codebase is hosted in the 'wget2' branch of wget's git repository, on
 Gitlab and on Github - all will be regularly synced.
 
-  [Wget2 on Savannah](https://savannah.gnu.org/git/?group=wget) (checkout branch 'wget2' after cloning)
+  [Wget2 on Savannah](https://savannah.gnu.org/git/?group=wget) (currently just has wget infos)
 
   [Wget2 on Gitlab](https://gitlab.com/rockdaboot/wget2)
 
