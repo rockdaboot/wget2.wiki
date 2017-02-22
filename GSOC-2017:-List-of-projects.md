@@ -11,11 +11,14 @@ Switching to a GNU licensed server code has several advantages:
 
 Please also see issue https://github.com/rockdaboot/wget2/issues/128
 
-Skills: C, HTTP (Server & Client)
-Difficulty: Medium
-Possible mentors: Christian Grothoff, Darshit Shah, Tim Rühsen
+**Skills:** C, HTTP (Server & Client), Multi-threading
+
+**Difficulty:** Medium
+
+**Possible mentors:** Christian Grothoff, Darshit Shah, Tim Rühsen
 
 
+***
 ## Design and implementation of a framework for plugins
 
 Plugins (*.so files on *nix) may be used to customize Wget's operation.
@@ -32,4 +35,10 @@ Examples:
 References
 https://savannah.gnu.org/bugs/index.php?45803
 https://github.com/rockdaboot/wget2/issues/80
+
+**Skills:** C, API Design, Multi-threading
+
+**Difficulty:** Medium
+
+**Possible mentors:** Darshit Shah, Tim Rühsen
 
