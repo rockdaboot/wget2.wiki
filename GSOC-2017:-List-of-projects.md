@@ -15,7 +15,7 @@ Please also see issue https://github.com/rockdaboot/wget2/issues/128
 
 **Difficulty:** Medium
 
-**Possible mentors:** Christian Grothoff, Darshit Shah, Tim Rühsen
+**Possible mentors:** Christian Grothoff, Darshit Shah, Giuseppe Scrivano, Tim Rühsen
 
 
 ***
@@ -40,5 +40,5 @@ https://github.com/rockdaboot/wget2/issues/80
 
 **Difficulty:** Medium
 
-**Possible mentors:** Darshit Shah, Tim Rühsen
+**Possible mentors:** Darshit Shah, Giuseppe Scrivano, Tim Rühsen
 
