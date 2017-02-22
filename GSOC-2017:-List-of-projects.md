@@ -9,3 +9,4 @@ Switching to a GNU licensed server code has several advantages:
 - proper separation of projects
 - code need for Wget2 testing also improves libmicrohttpd and more projects will benefit from that
 
+Please also see issue https://github.com/rockdaboot/wget2/issues/128
