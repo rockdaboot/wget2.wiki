@@ -42,3 +42,47 @@ https://github.com/rockdaboot/wget2/issues/80
 
 **Possible mentors:** Darshit Shah, Giuseppe Scrivano, Tim Rühsen
 
+***
+## Design and implementation of a fuzzing framework for Wget2 and libwget
+
+Wget2 relies heavily on libwget. The library functions have to be tested with all kinds of input. That's were a fuzzer enters the game. There are several fuzzers out there. But using libFuzzer (http://llvm.org/docs/LibFuzzer.html) has the advantage that we can possibly use the results at Google's OSS-Fuzz project (https://github.com/google/oss-fuzz).
+
+Wget2 also has to be fuzzed of course.
+
+**Skills:** C, Fuzzing
+
+**Difficulty:** Easy
+
+**Possible mentors:** Darshit Shah, Giuseppe Scrivano, Tim Rühsen
+
+
+***
+## Design and implementation of a statistics module
+
+Different kinds of statistics may be of interest.
+- Host-based:
+  - duration of DNS lookups
+  - plain text or TLS
+  - version of TLS negotiation
+  - duration of negotiation
+  - size of cert chain (number of certificates)
+  - support for TCP FastOpen, TLS session resumption, TLS fast start, ...
+  - OCSP lookup (not supported, no answer, positive answer, negative answer)
+  - features of server (HSTS, HPKP, CSP, ...)
+  - ...
+  This could be done as stand-alone tool (e.g. for examples/)
+
+- Site-based (--recursive):
+  - number of documents by status
+  - explicit list of documents by status
+  - server response time per document (request until header)
+  - size of documents / directory
+  - references / relationship between document (maybe a tree'ish output as well)
+  - ...
+
+
+**Skills:** C
+
+**Difficulty:** Easy
+
+**Possible mentors:** Darshit Shah, Giuseppe Scrivano, Tim Rühsen
