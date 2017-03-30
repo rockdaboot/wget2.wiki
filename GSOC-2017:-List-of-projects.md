@@ -1,3 +1,5 @@
+Please also take a look [here](https://github.com/darnir/wget/wiki/Google-Summer-of-Code) for more information on how GNU Wget conducts GSoC, some FAQs and a sample proposal.
+
 ## Design and implementation of a test suite using libmicrohttpd.
 
 The current test suite is written in C.
