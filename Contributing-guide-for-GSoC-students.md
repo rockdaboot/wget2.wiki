@@ -35,7 +35,7 @@ You'll do this periodically.  :)
     `git commit <modified_file>`
 6. Push your changes to your fork:
 
-    `git push origin master`
+    `git push origin <branch_name>`
 7. [Create a pull request](https://github.com/rockdaboot/wget2/compare) to merge your changes with the [upstream](https://github.com/rockdaboot/wget2)
 8. Wait for review.
 9. Repeat steps 4, 5 & 6 if more changes are requested
