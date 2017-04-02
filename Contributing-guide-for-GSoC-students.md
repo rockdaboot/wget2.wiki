@@ -28,7 +28,7 @@ You'll do this periodically.  :)
 3. For said issue/feature create a new branch:
 
     `git checkout -b <branch_name>`
-4. Make your changes using IDE/text editor of your choice
+4. Make your changes using IDE/text editor of your choice. We use the [kernel coding style](https://github.com/torvalds/linux/blob/master/Documentation/process/coding-style.rst) here, and so you should. Please, try to stick to it.
 5. `git add` and `git commit` your changes:
 
     `git add <modified_file>`  
