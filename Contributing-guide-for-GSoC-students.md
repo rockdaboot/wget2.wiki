@@ -62,6 +62,7 @@ You need to do this periodically.
 ## Documentation
 * wget2
     1. Once you built the project head over to `docs/html/index.html`
+    2. `wget2 --help`
 * GnuTLS
     1. [GnuTLS Manual](https://www.gnutls.org/manual/gnutls.html)
 * C
