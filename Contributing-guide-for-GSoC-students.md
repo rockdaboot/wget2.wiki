@@ -4,10 +4,10 @@ This is a quick-start guide for GSoC students. This is **not** meant to be a `gi
 You only need to do this once.
 1. Tell `git` your name:
 
-    `git config --global user.name "Firstname Lastname"`  
+    `git config --global user.name "<Firstname> <Lastname>"`  
 2. Tell `git` your email address:  
 
-    `git config --global user.email youremail@domain.com`
+    `git config --global user.email <youremail@domain.com>`
 
 ## `wget2` Setup
 You only need to do this once.
@@ -41,7 +41,7 @@ You'll to do this periodically. :)
 9. Repeat steps 4, 5 & 6 if more changes are requested
 10. Delete the local branch and remote branch once your changes get merged:
 
-    `git branch -d branch_name`  
+    `git branch -d <branch_name>`  
     `git push origin -d <branch_name>`
 11. Go to step 1
 
