@@ -63,6 +63,7 @@ You need to do this periodically.
 * wget2
     1. Once you built the project head over to `docs/html/index.html`
     2. `wget2 --help`
+    3. [wget2 wiki](https://github.com/rockdaboot/wget2/wiki)
 * GnuTLS
     1. [GnuTLS Manual](https://www.gnutls.org/manual/gnutls.html)
 * C
