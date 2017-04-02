@@ -14,7 +14,7 @@ You only need to do this once.
 1. Fork the [upstream](https://github.com/rockdaboot/wget2) via Github interface
 2. Clone your fork: 
 
-    `git clone git@github.com:<your-username>/wget2.git`
+    `git clone https://github.com/<your username>/wget2.git`
 
 3. Add upstream repository:
 
