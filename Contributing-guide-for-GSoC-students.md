@@ -60,16 +60,16 @@ You need to do this periodically.
 
     `git push origin master`
 ## Documentation
-* wget2
+* `wget2`
     1. Once you built the project head over to `docs/html/index.html`
     2. `wget2 --help`
-    3. [wget2 wiki](https://github.com/rockdaboot/wget2/wiki)
+    3. [wget2 Github wiki](https://github.com/rockdaboot/wget2/wiki)
 * GnuTLS
     1. [GnuTLS Manual](https://www.gnutls.org/manual/gnutls.html)
 * C
     1. [C99 Standard](http://www.open-std.org/jtc1/sc22/wg14/www/docs/n1256.pdf)
     2. [C99 Rationale](http://www.open-std.org/jtc1/sc22/wg14/www/docs/n897.pdf)
-* git
+* `git`
     1. [Git Documentation](https://git-scm.com/doc)
     2. [Pro Git book](https://git-scm.com/book/en/v2)
 * Github
