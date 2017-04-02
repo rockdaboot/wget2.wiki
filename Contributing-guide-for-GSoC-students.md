@@ -22,7 +22,7 @@ You only need to do this once.
 4. Build `wget2` as explained in [README](https://github.com/rockdaboot/wget2/blob/master/README.md)
 
 ## Development
-You'll to do this periodically. :)
+You'll do this periodically.  :)
 1. Pick an issue from [Issues](https://github.com/rockdaboot/wget2/issues) or
 2. [Create new issue](https://github.com/rockdaboot/wget2/issues/new) if you want to add a new feature
 3. For said issue/feature create a new branch:
