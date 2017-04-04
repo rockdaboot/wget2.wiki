@@ -49,7 +49,7 @@ You'll do this periodically.  :)
 10. Delete the local branch and remote branch once your changes get merged:
 
     `$ git branch -d <branch_name>`  
-    `$ git push origin -d <branch_name>`
+    `$ git push origin --delete <branch_name>`
 11. Go to step 1
 
 ## Syncing Your Fork
