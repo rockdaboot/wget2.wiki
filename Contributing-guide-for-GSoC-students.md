@@ -19,7 +19,14 @@ You only need to do this once.
 3. Add upstream repository:
 
     `git remote add upstream https://github.com/rockdaboot/wget2.git`
-4. Build `wget2` as explained in [README](https://github.com/rockdaboot/wget2/blob/master/README.md)
+4. Build `wget2` as explained in [README](https://github.com/rockdaboot/wget2/blob/master/README.md)  
+
+   Sample build:  
+
+    `./bootstrap`  
+    `./configure --enable-fsanitize-msan --enable-fsanitize-tsan --enable-fsanitize-ubsan --enable-manywarnings`  
+    `make clean`  
+    `make check`  
 
 ## Development
 You'll do this periodically.  :)
