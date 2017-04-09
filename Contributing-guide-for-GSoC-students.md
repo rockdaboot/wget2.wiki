@@ -24,7 +24,7 @@ You only need to do this once.
    Sample build:  
 
     `$ ./bootstrap`  
-    `$ ./configure --enable-fsanitize-msan --enable-fsanitize-tsan --enable-fsanitize-ubsan --enable-manywarnings`  
+    `$ ./configure --enable-fsanitize-msan --enable-fsanitize-ubsan --enable-manywarnings`  
     `$ make clean`  
     `$ make check`  
 
