@@ -27,6 +27,7 @@ You only need to do this once.
     `$ ./configure --enable-fsanitize-msan --enable-fsanitize-ubsan --enable-manywarnings`  
     `$ make clean`  
     `$ make check`  
+    `$ make check-coverage`
 
 ## Development
 You'll do this periodically.  :)
