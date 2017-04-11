@@ -41,10 +41,14 @@ You'll do this periodically.  :)
     `$ git commit <modified_file>`
 6. Push your changes to your fork:
 
-    `$ git push origin <branch_name>`
+    `$ git push`
 7. [Create a pull request](https://github.com/rockdaboot/wget2/compare) to merge your changes with the [upstream](https://github.com/rockdaboot/wget2)
 8. Wait for review.
-9. Repeat steps 4, 5 & 6 if more changes are requested
+9. Repeat steps 4, 5 & 6 if more changes are requested.
+
+Since you are working on your own repository called 'origin', feel free to make any changes to your branch.
+You may delete and change commits like you want and then pushing them to Github with `git push -f`. This overwrites the history there as well - and that is what you want. If you already made a Pull Request (PR), Github will automatically update it for you. There is no need to close a PR and open a new one. Even the Continuous Integration (CI) will start again with your changes.
+
 10. Delete the local branch and remote branch once your changes get merged:
 
     `$ git branch -d <branch_name>`  
