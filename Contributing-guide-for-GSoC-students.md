@@ -68,8 +68,7 @@ You need to do this periodically.
     `$ git merge upstream/master`
 4. Push the merged code to your fork:  
 
-    `$ git push origin master`
-## Documentation
+    `$ git push`
 * `wget2`
     1. Once you built the project head over to `docs/html/index.html`
     2. `wget2 --help`
