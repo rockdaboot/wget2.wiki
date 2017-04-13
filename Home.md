@@ -64,13 +64,15 @@ scripts.
     --tls-resume        Enable TLS Session Resumption. (default: on)
     --tls-session-file  Set file for TLS Session caching. (default: ~/.wget-session)
     --tls-false-start   Enable TLS False Start (needs GnuTLS 3.5+). (default: on)
+    --cut-url-get-vars  Cut HTTP GET vars from URLs. (default: off)
+    --cut-file-get-vars Cut HTTP GET vars from file names. (default: off)
 
 ## Different behavior of Wget2
 - new 'include' statement for config files, e.g. to load /etc/wget/conf.d/*.conf
 - --input-file - (reading URLs from stdin) starts downloading with the first
   URL to allow slow URL generators feed Wget2
 - check HTTP 'ETag' to avoid parsing doublettes
-- use HTTP 'Accept-Encoding': gzip, deflate, lzma, bzip2
+- use HTTP 'Accept-Encoding': gzip, deflate, lzma, bzip2, br
 - CLI string options can be set to NULL by prepending a --no-, e.g. --no-user-agent
 - boolean CLI options can all be set to true or false
 - $WGETRC is not read so far
